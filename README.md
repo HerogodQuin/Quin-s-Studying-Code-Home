@@ -28,6 +28,7 @@
 
 - 板块说明：[`after-sales/README.md`](after-sales/README.md)
 - 周索引：[`after-sales/INDEX.md`](after-sales/INDEX.md)
+- 高频问题速查：[`after-sales/faq/README.md`](after-sales/faq/README.md)
 
 ## 说明
 
