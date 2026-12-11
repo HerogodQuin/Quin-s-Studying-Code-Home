@@ -18,6 +18,11 @@ after-sales/
 ├── INDEX.md         # 周索引
 ├── faq/
 │   └── README.md    # 高频问题与解决方案（按症状分类）
+├── tools/
+│   └── set_tool_dynamics.sh   # 旧版 Tool 动力学参数修改脚本
+├── docs/
+│   ├── APEX_遥操作_IK解算接口说明_Pro.md
+│   └── APEX_遥操作_IK解算接口说明_Pro.pdf
 └── 2026/
     └── 2026-W49.md  # 每周记录
 ```
@@ -37,6 +42,15 @@ after-sales/
 按症状分类的故障排查文档，覆盖启动/依赖、ROS 与网络、遥操控制链、夹爪、相机、录制回放、头显底盘：
 
 - [高频问题与解决方案](faq/README.md)
+
+## 接口文档
+
+- [APEX 遥操作 IK 解算接口说明（Pro）](docs/APEX_遥操作_IK解算接口说明_Pro.md)
+- [PDF 版](docs/APEX_遥操作_IK解算接口说明_Pro.pdf)
+
+## 工具
+
+- [set_tool_dynamics.sh](tools/set_tool_dynamics.sh) — 旧版（< 1.1.7.2）Tool 动力学参数修改脚本
 
 ## 索引
 

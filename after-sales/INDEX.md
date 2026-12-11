@@ -6,6 +6,10 @@
 |---|---|---|---|---|
 | 2026-W49 | 2026-11-30 ~ 2026-12-06 | 3 | Q1 OPEN：Pro 绝对模式 3cm 映射偏移（暂停）；Q2 RESOLVED：apex-robot 启动缺库（cap_sys_nice + ld.so.conf）；Q3 DELIVERED：旧版 Tool 参数修改脚本 | [2026/2026-W49.md](2026/2026-W49.md) |
 
+## 文档
+
+- [APEX 遥操作 IK 解算接口说明（Pro）](docs/APEX_遥操作_IK解算接口说明_Pro.md) — [PDF](docs/APEX_遥操作_IK解算接口说明_Pro.pdf)
+
 ## 工具
 
 - [set_tool_dynamics.sh](tools/set_tool_dynamics.sh) — 旧版（< 1.1.7.2）Tool 动力学参数修改脚本
