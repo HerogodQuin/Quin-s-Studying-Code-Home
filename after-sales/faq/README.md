@@ -1059,6 +1059,19 @@ df -h
 - 把客户数据上传外部服务。
 - 在客户机器保存密码、token、私钥或长期后门。
 
+
+---
+
+## 13. 天机 SDK / Skye MIT 相关
+
+以下为天机 FX/Gento SDK 支持资料，放在本目录便于统一检索：
+
+- [普通 MIT 与 User MIT 的区别](mit-vs-user-mit.md)
+- [天机 SDK 工具负载参数读写最小方案](tool-payload-read-write.md)
+- [Skye MIT 完整教程](https://github.com/HerogodQuin/TJ_FX_ROBOT_CONTRL_SDK/blob/main/SKYE_MIT/SKYE_MIT_TUTORIAL.md)
+- [Skye MIT Q&A](https://github.com/HerogodQuin/TJ_FX_ROBOT_CONTRL_SDK/blob/main/SKYE_MIT/SKYE_MIT_FAQ.md)
+- [Skye MIT 示例代码](https://github.com/HerogodQuin/TJ_FX_ROBOT_CONTRL_SDK/blob/main/SKYE_MIT/example_skye_mit.py)
+
 ---
 
 > 本文件整理自售后知识包；如现场版本与本文行为不符，以目标机 `dpkg`、日志和 topic 数据为准。
