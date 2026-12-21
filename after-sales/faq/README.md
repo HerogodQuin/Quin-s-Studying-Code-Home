@@ -1068,6 +1068,7 @@ df -h
 
 - [普通 MIT 与 User MIT 的区别](mit-vs-user-mit.md)
 - [天机 SDK 工具负载参数读写最小方案](tool-payload-read-write.md)
+- [力传感器清零（EtherCAT SDO）](force-sensor-zero.md)
 - [Skye MIT 完整教程](https://github.com/HerogodQuin/TJ_FX_ROBOT_CONTRL_SDK/blob/main/SKYE_MIT/SKYE_MIT_TUTORIAL.md)
 - [Skye MIT Q&A](https://github.com/HerogodQuin/TJ_FX_ROBOT_CONTRL_SDK/blob/main/SKYE_MIT/SKYE_MIT_FAQ.md)
 - [Skye MIT 示例代码](https://github.com/HerogodQuin/TJ_FX_ROBOT_CONTRL_SDK/blob/main/SKYE_MIT/example_skye_mit.py)
