@@ -46,3 +46,29 @@ python3 rename_bags.py --config /home/nvidia/.tj_config/apex-beta/config.yaml
 - 只处理包含 `metadata.yaml` 和 `.mcap/.db3` 的完整 bag；缺少 `metadata.yaml` 的目录视为仍在录制或未正常结束并跳过；
 - 已有的 `bagN` 保持不动，后续新 bag 从当前最大编号 +1 继续编号，重复运行安全；
 - 仅重命名目录本身，bag 内 `metadata.yaml` 使用相对路径，重命名后回放扫描不受影响；建议先停止录制/回放再执行。
+
+
+## zero_force_sensor.sh / zero_force_sensor.py
+
+适用：Gento / FX SDK **04 版本（0407 / 4.7.x）**，末端力传感器清零（EtherCAT SDO，Write SDO）。
+
+用途：复现 FXPlatform 的 **EtherCAT SDO → Write SDO** 操作。`master` 0 = 左臂 (Arm0)、1 = 右臂 (Arm1)；其余参数两臂相同：`slave=8`、`index=0x2021`、`subindex=0x2E`、`int32`、`value=0x100`。只发送 SDO 清零指令，不下发任何运动指令。
+
+用法：
+
+```bash
+./zero_force_sensor.sh          # 双臂依次清零（master 0 → 1）
+./zero_force_sensor.sh 0        # 只清左臂 (left)
+./zero_force_sensor.sh 1        # 只清右臂 (right)
+./zero_force_sensor.sh both     # 同无参数
+./zero_force_sensor.sh --ip 6.6.7.190
+python zero_force_sensor.py 0   # 直接运行 Python
+```
+
+说明：
+
+- 脚本默认连接控制器 `6.6.7.190`，可在命令行用 `--ip` 覆盖；`--slave/--index/--subindex/--value` 也可覆盖；
+- SDK 路径自动探测（`GENTO_SDK_ROOT` 环境变量或脚本相对路径），也可手动设置 `GENTO_SDK_ROOT` 指向包含 `PYTHON_SDK/GentoRobot.py` 的目录；
+- `.sh` 自动查找 Python 3（`python3` / `python` / `py -3`）并透传参数，Windows 下用 Git Bash 运行；
+- 退出码：`0` 全部成功；`1` 连接失败；`2` 至少一条臂写入失败；
+- 清零时确保末端空载、无外力；脚本已做语法/加载检查，首次实机运行请在急停随手可及的情况下确认结果。
