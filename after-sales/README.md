@@ -19,7 +19,8 @@ after-sales/
 ├── faq/
 │   └── README.md    # 高频问题与解决方案（按症状分类）
 ├── tools/
-│   └── set_tool_dynamics.sh   # 旧版 Tool 动力学参数修改脚本
+│   ├── set_tool_dynamics.sh   # 旧版 Tool 动力学参数修改脚本
+│   └── rename_bags.py         # bag 目录按时间顺序重命名为 bag0/bag1/bag2
 ├── docs/
 │   ├── APEX_遥操作_IK解算接口说明_Pro.md
 │   └── APEX_遥操作_IK解算接口说明_Pro.pdf
@@ -53,6 +54,7 @@ after-sales/
 ## 工具
 
 - [set_tool_dynamics.sh](tools/set_tool_dynamics.sh) — 旧版（< 1.1.7.2）Tool 动力学参数修改脚本
+- [rename_bags.py](tools/rename_bags.py) — 按录制时间顺序把 bag 目录重命名为 bag0、bag1、bag2（自动读取 YAML 存储路径）
 
 ## 索引
 

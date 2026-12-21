@@ -25,3 +25,24 @@ sudo bash set_tool_dynamics.sh --model luna --same "v1,...,v10" --restart
 - 自动备份、显示 diff、确认后写入；只改 `left_tool` / `right_tool` 两行；
 - `kernelmind-apex >= 1.1.7.2` 默认拒绝，提示改用 ApexTeleop 配置页面；`--force` 可强制；
 - 修改/重启前保持机器人未使能，按现场授权流程执行。
+
+## rename_bags.py
+
+适用：Gento（含 Luna）1.1.7.4 等 Core 版本，把 `recorded_bags/` 下录制生成的长名称 bag 目录，按录制时间顺序重命名为 `bag0`、`bag1`、`bag2` ...
+
+用法：
+
+```bash
+python3 rename_bags.py --dry-run   # 只预览不改名
+python3 rename_bags.py             # 预览后确认改名
+python3 rename_bags.py -y          # 直接改名
+python3 rename_bags.py --config /home/nvidia/.tj_config/apex-beta/config.yaml
+```
+
+说明：
+
+- 自动读取当前 Core 配置 `config.yaml` 中的 `storage.bag_storage_root`，扫描 `<bag_storage_root>/recorded_bags/`；探测顺序为 `--config` → 环境变量 `APEX_CONFIG_FILE` / `APEX_CONFIG_DIR` → `/etc/apex/apex.env` 的 `APEX_CONFIG_DIR` → `~/.tj_config/apex-beta/config.yaml` 等默认路径；
+- 按目录名内嵌时间戳排序（如 `ik_request_YYYYMMDD_HHMMSS`、`my_bag-YY-MM-DD-HH-MM-SS`），无法解析时回退目录修改时间；
+- 只处理包含 `metadata.yaml` 和 `.mcap/.db3` 的完整 bag；缺少 `metadata.yaml` 的目录视为仍在录制或未正常结束并跳过；
+- 已有的 `bagN` 保持不动，后续新 bag 从当前最大编号 +1 继续编号，重复运行安全；
+- 仅重命名目录本身，bag 内 `metadata.yaml` 使用相对路径，重命名后回放扫描不受影响；建议先停止录制/回放再执行。
