@@ -21,11 +21,11 @@ robot.config_sdo_write_int32(master, 8, "0x2021", "0x2E", 0x100)
 
 ## 脚本
 
-已提供可直接运行的脚本（放在 SDK 示例仓库 `FT_ZERO/` 目录）：
+已提供可直接运行的脚本（放在本仓库 `after-sales/tools/` 目录）：
 
-- [zero_force_sensor.py](https://github.com/HerogodQuin/TJ_FX_ROBOT_CONTRL_SDK/blob/main/FT_ZERO/zero_force_sensor.py) — 连接控制器（默认 `6.6.7.190`），对指定臂下发清零 SDO
-- [zero_force_sensor.sh](https://github.com/HerogodQuin/TJ_FX_ROBOT_CONTRL_SDK/blob/main/FT_ZERO/zero_force_sensor.sh) — 自动查找 Python 3 并调用上面的 py 文件
-- [README](https://github.com/HerogodQuin/TJ_FX_ROBOT_CONTRL_SDK/blob/main/FT_ZERO/README.md)
+- [zero_force_sensor.py](../tools/zero_force_sensor.py) — 连接控制器（默认 `6.6.7.190`），对指定臂下发清零 SDO
+- [zero_force_sensor.sh](../tools/zero_force_sensor.sh) — 自动查找 Python 3 并调用上面的 py 文件
+- [工具说明](../tools/README.md)
 
 用法：
 
