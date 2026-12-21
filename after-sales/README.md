@@ -20,7 +20,9 @@ after-sales/
 │   └── README.md    # 高频问题与解决方案（按症状分类）
 ├── tools/
 │   ├── set_tool_dynamics.sh   # 旧版 Tool 动力学参数修改脚本
-│   └── rename_bags.py         # bag 目录按时间顺序重命名为 bag0/bag1/bag2
+│   ├── rename_bags.py         # bag 目录按时间顺序重命名为 bag0/bag1/bag2
+│   ├── zero_force_sensor.sh   # 力传感器清零脚本（04 SDK，EtherCAT SDO）
+│   └── zero_force_sensor.py   # 力传感器清零 Python 实现
 ├── docs/
 │   ├── APEX_遥操作_IK解算接口说明_Pro.md
 │   └── APEX_遥操作_IK解算接口说明_Pro.pdf
@@ -55,6 +57,7 @@ after-sales/
 
 - [set_tool_dynamics.sh](tools/set_tool_dynamics.sh) — 旧版（< 1.1.7.2）Tool 动力学参数修改脚本
 - [rename_bags.py](tools/rename_bags.py) — 按录制时间顺序把 bag 目录重命名为 bag0、bag1、bag2（自动读取 YAML 存储路径）
+- [zero_force_sensor.sh](tools/zero_force_sensor.sh) / [zero_force_sensor.py](tools/zero_force_sensor.py) — 力传感器清零（04 SDK，EtherCAT SDO，master 0/1）
 
 ## 索引
 
